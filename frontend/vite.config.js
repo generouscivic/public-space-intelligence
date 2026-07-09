@@ -5,10 +5,10 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 5173,
-    allowedHosts: ["public-space-intelligence-production.up.railway.app"]
+    allowedHosts: true
   },
   preview: {
     port: 4173,
-    allowedHosts: ["public-space-intelligence-production.up.railway.app"]
+    allowedHosts: true
   }
 });
